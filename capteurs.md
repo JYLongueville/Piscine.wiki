@@ -1,5 +1,3 @@
- / https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_
-
 # Principes et fonctionnement
 ## pH sensor:
 * https://www.youtube.com/watch?v=P1wRXTl2L3I / https://www.youtube.com/watch?v=e3e5UFKGW6Q
