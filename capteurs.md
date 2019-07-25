@@ -1,1 +1,1 @@
-https://www.dfrobot.com/product-1025.html
+https://www.dfrobot.com/product-1025.html / https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_
