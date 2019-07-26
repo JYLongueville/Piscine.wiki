@@ -11,10 +11,12 @@
 https://www.dfrobot.com/blog-1138.html Sélection de capteurs immersibles  
 https://www.dfrobot.com/product-1025.html Sonde Lab + pH meter v1.0  
 * blog : https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_
+* https://github.com/jimaobian/DFRobotWiki/wiki/PH_meter_self-checking 
    
 https://www.dfrobot.com/product-1782.html Sonde Lab + pH meter v2.0 + solutions tampons  
 * blog: https://wiki.dfrobot.com/PH_meter_SKU__SEN0161_  
 * Github: https://github.com/DFRobot/DFRobot_PH  
+* https://github.com/jimaobian/DFRobotWiki/wiki/PH_meter_temperature_compensation
 
 https://www.dfrobot.com/product-1074.html Sonde Industrielle sans pH meter  
 https://www.dfrobot.com/product-1110.html Sonde Industrielle + pH meter v1.1  
