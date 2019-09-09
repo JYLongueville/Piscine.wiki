@@ -21,6 +21,7 @@ https://www.poolcalculator.com/what-is-free-chlorine-combined-chlorine-and-total
 # Projects
 https://www.hackster.io/jbrichau/pool-buddy-f4c787
 https://www.hackster.io/breakpointer/swimming-pool-water-sensor-3e31da
+https://damien.douxchamps.net/elec/ph_meter/
 
 # Fournisseurs
 ## DFRobots
