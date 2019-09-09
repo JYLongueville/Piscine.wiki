@@ -12,6 +12,12 @@
 * https://blog.orendatech.com/understanding-orp
 * https://blog.orendatech.com/orp-lsi-future-water-chemistry
 
+### Chlorine
+https://www.swimuniversity.com/total-free-chlorine-difference/
+http://www.elecro.co.uk/guide-to-swimming-pool-water-chemistry
+https://fibretechinc.com/blog/understanding-free-chlorine-versus-total-chlorine-in-pools/
+https://www.poolcalculator.com/what-is-free-chlorine-combined-chlorine-and-total-chlorine/
+
 # Projects
 https://www.hackster.io/jbrichau/pool-buddy-f4c787
 https://www.hackster.io/breakpointer/swimming-pool-water-sensor-3e31da
