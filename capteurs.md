@@ -6,6 +6,16 @@
 ## EC / conductivite
 * https://www.youtube.com/watch?v=4ww1BUz-BCE
 
+## ORP
+* https://aquamagazine.com/builder/the-potential-of-orp.html
+* https://blog.orendatech.com/breakpoint-chlorination-explained
+* https://blog.orendatech.com/understanding-orp
+* https://blog.orendatech.com/orp-lsi-future-water-chemistry
+
+# Projects
+https://www.hackster.io/jbrichau/pool-buddy-f4c787
+https://www.hackster.io/breakpointer/swimming-pool-water-sensor-3e31da
+
 # Fournisseurs
 ## DFRobots
 https://www.dfrobot.com/blog-1138.html Sélection de capteurs immersibles  
